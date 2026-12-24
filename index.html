@@ -23,7 +23,7 @@ a{color:#1d2140;background:#ffd95e;padding:12px 20px;text-decoration:none}
 <script>
 {
 // Apps Script 웹 앱 주소. 비어 있으면 이동하지 않음
-const APP = '';
+const APP = 'https://script.google.com/macros/s/AKfycbweA6DyKMwLr1HZ5VVlJVQpufvgXYLPkjiJUBT2V9KP-Qx81P34zqpO6rK5MiGPBpb2DA/exec';
 const t = new URLSearchParams(location.search).get('t') || '';
 if (/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(APP)) {
   // 트리 번호만 넘기고 관리 키 등 다른 값은 버림
